@@ -81,3 +81,4 @@ GET /api/health/providers/clist
    - CLIST data **never** automatically overrides authoritative native verification logic.
    - When CLIST supplies contest participant data, records are explicitly tagged with `provider = "clist"`.
    - If `CLIST_API_KEY` is missing or unconfigured, the system logs `[CLIST] API key not configured - provider disabled` and cleanly continues operating without crashing.
+# Ethrahub
